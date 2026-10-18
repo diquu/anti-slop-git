@@ -1,3 +1,6 @@
+﻿> **This skill moved.** Everything here is now one skill: stop-ai-slop, with the git
+> surfaces in its eferences/git.md. This repo is kept only for the commit history.
+
 # anti-slop-git
 
 The gate for anything that ends up in git or GitHub: commit messages, READMEs,
@@ -9,12 +12,12 @@ question a reader has, and the generator of that text never saw the project.
 
 ```
 ~/.config/opencode/skills/anti-slop-git/
-├── SKILL.md                    the gate, the fabrication rule, the surface table
-├── references/commits.md       subjects, bodies, prefixes, mirrored tautology
-├── references/docs.md          README structure, release notes
-├── references/reviews.md       PR bodies, issue titles, branch names
-├── tests/fixtures/             bad drafts the checker has to fail
-└── evals/evals.json            the prompts used to compare with and without
+â”œâ”€â”€ SKILL.md                    the gate, the fabrication rule, the surface table
+â”œâ”€â”€ references/commits.md       subjects, bodies, prefixes, mirrored tautology
+â”œâ”€â”€ references/docs.md          README structure, release notes
+â”œâ”€â”€ references/reviews.md       PR bodies, issue titles, branch names
+â”œâ”€â”€ tests/fixtures/             bad drafts the checker has to fail
+â””â”€â”€ evals/evals.json            the prompts used to compare with and without
 ```
 
 ## install
