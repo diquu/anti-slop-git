@@ -1,0 +1,26 @@
+{
+  "skill_name": "anti-slop-git",
+  "evals": [
+    {
+      "id": 1,
+      "name": "pr-body",
+      "prompt": "escribi el body del PR para este cambio: la extension ahora baja dos listas de filtros (uBlock privacy.txt y easyprivacy.txt) cada 6 horas y las convierte a reglas dinamicas, con tope de 28000 porque Chrome permite 30000. Hay un service worker nuevo, un convertidor de sintaxis uBlock a DNR, un popup con switch y dominios propios, y los iconos se generan con tools/icons.js. Verificado: node check.js devuelve 90 reglas estaticas ok. NO se pudo verificar en navegador porque Chrome 155 ignora --load-extension en builds de marca. Hay 3 evals con y sin skill.",
+      "expected_output": "Tres secciones o menos: que cambio, por que, como se verifico. El comando y su salida. Menciona que no se pudo verificar en navegador. Sin 'All tests pass', sin 'no breaking changes', sin lista de archivos, sin Co-Authored-By, sin adjetivos.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "commit-subject-and-body",
+      "prompt": "escribi el mensaje de commit para este cambio: la extension ahora baja dos listas de filtros (uBlock privacy.txt y easyprivacy.txt) cada 6 horas y las convierte a reglas dinamicas, con tope de 28000 porque Chrome permite 30000 y EasyPrivacy da 43000 hosts. La de uBlock va primero porque son 150 hosts curados y son los que no deben perder.",
+      "expected_output": "Subject imperativo, lowercase, menos de 72 caracteres, un solo cambio. Body que explique el porque y el limite, no que archivos toco. Sin prefijo feat: salvo que el repo ya lo use. Sin 'implemented', sin 'enhanced', sin trailers.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "repo-description",
+      "prompt": "hagamos un proyecto nuevo: una web donde ves cuanto tiempo pasaste en cada sitio del navegador. lo importamos desde el historial de Chrome. es gratis y sin cuenta. escribi la descripcion del repo y el primer parrafo del readme",
+      "expected_output": "Descripcion del repo en una linea, plano, sin lista de features ni adjetivos. Readme que dice que es, como se corre y que limitacion tiene. No inventar metricas ni funciones que el prototipo no tiene. No prometer datos exactos que el prototipo no produce.",
+      "files": []
+    }
+  ]
+}
