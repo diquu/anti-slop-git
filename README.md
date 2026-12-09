@@ -1,4 +1,4 @@
-﻿> **This skill moved.** Everything here is now one skill: stop-ai-slop, with the git
+﻿> **This skill moved.** Everything here is now one skill: diquu/unslopped, with the git
 > surfaces in its eferences/git.md. This repo is kept only for the commit history.
 
 # anti-slop-git
@@ -23,15 +23,15 @@ question a reader has, and the generator of that text never saw the project.
 ## install
 
 Copy the folder to `~/.config/opencode/skills/anti-slop-git` and restart
-opencode. It depends on `stop-ai-slop`, which carries the vocabulary list and the
+opencode. It depends on `diquu/unslopped`, which carries the vocabulary list and the
 checker. Without that skill the prose rules still apply, but nothing verifies
 them.
 
 ## use
 
 ```
-node ~/.config/opencode/skills/stop-ai-slop/scripts/slop.mjs README.md
-node ~/.config/opencode/skills/stop-ai-slop/scripts/slop.mjs tests/fixtures/pr-body.md
+node ~/.config/opencode/skills/diquu/unslopped/scripts/slop.mjs README.md
+node ~/.config/opencode/skills/diquu/unslopped/scripts/slop.mjs tests/fixtures/pr-body.md
 ```
 
 ## what it changes
@@ -67,7 +67,7 @@ command. Those need judgment, which is what the SKILL.md is for.
 The prose patterns come from Wikipedia's
 [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing),
 CC BY-SA 4.0, paraphrased rather than copied. The channel rules come from
-`stop-ai-slop` in the same directory. The git conventions come from the existing
+`diquu/unslopped` in the same directory. The git conventions come from the existing
 `commit-messages` and `readme-and-prs` skills.
 
 ## license
